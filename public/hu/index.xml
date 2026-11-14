@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Gergő Sütő – Személyes weboldal</title>
-		<link>gergosuto.com/hu/</link>
+		<link>https://gergosuto.com/hu/</link>
 		<description>Recent content on Gergő Sütő – Személyes weboldal</description>
 		<generator>Hugo</generator>
 		<language>hu</language>
@@ -12,26 +12,26 @@
 		
 			<lastBuildDate>Sat, 14 Nov 2026 00:00:00 +0100</lastBuildDate>
 		
-			<atom:link href="gergosuto.com/hu/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://gergosuto.com/hu/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Határok között</title>
-				<link>gergosuto.com/hu/albums/hatarok-kozott/</link>
+				<link>https://gergosuto.com/hu/albums/hatarok-kozott/</link>
 				<pubDate>Sat, 14 Nov 2026 00:00:00 +0100</pubDate>
-				<guid>gergosuto.com/hu/albums/hatarok-kozott/</guid>
+				<guid>https://gergosuto.com/hu/albums/hatarok-kozott/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Rendes káosz</title>
-				<link>gergosuto.com/hu/albums/rendes-kaosz/</link>
+				<link>https://gergosuto.com/hu/albums/rendes-kaosz/</link>
 				<pubDate>Fri, 13 Nov 2026 00:00:00 +0100</pubDate>
-				<guid>gergosuto.com/hu/albums/rendes-kaosz/</guid>
+				<guid>https://gergosuto.com/hu/albums/rendes-kaosz/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Te mit látsz?</title>
-				<link>gergosuto.com/hu/albums/te-mit-latsz/</link>
+				<link>https://gergosuto.com/hu/albums/te-mit-latsz/</link>
 				<pubDate>Wed, 07 Jan 2015 00:00:00 +0100</pubDate>
-				<guid>gergosuto.com/hu/albums/te-mit-latsz/</guid>
+				<guid>https://gergosuto.com/hu/albums/te-mit-latsz/</guid>
 				<description></description>
 			</item>
 	</channel>

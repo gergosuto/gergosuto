@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Albums on Gergő Sütő – Personal Website</title>
-		<link>gergosuto.com/albums/</link>
+		<link>https://gergosuto.com/albums/</link>
 		<description>Recent content in Albums on Gergő Sütő – Personal Website</description>
 		<generator>Hugo</generator>
 		<language>en</language>
@@ -12,26 +12,26 @@
 		
 			<lastBuildDate>Sat, 14 Nov 2026 00:00:00 +0100</lastBuildDate>
 		
-			<atom:link href="gergosuto.com/albums/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://gergosuto.com/albums/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Between Borders</title>
-				<link>gergosuto.com/albums/between-borders/</link>
+				<link>https://gergosuto.com/albums/between-borders/</link>
 				<pubDate>Sat, 14 Nov 2026 00:00:00 +0100</pubDate>
-				<guid>gergosuto.com/albums/between-borders/</guid>
+				<guid>https://gergosuto.com/albums/between-borders/</guid>
 				<description>&lt;p&gt;Since I moved countries in 2016, at the age of 18, people often ask me: &amp;ldquo;Where is home to you?&amp;rdquo; I have no straightforward answer to this question. When I&amp;rsquo;m in the Netherlands, I feel Hungarian; when I&amp;rsquo;m in Hungary, I feel more Dutch than Hungarian. I can&amp;rsquo;t say that I am neither of the two, and it would surely feel strange to say &amp;lsquo;both&amp;rsquo;. It is a kind of in-between, limbo state. The photos of &lt;em&gt;Between Borders&lt;/em&gt; remind me of this feeling.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Orderly Chaos</title>
-				<link>gergosuto.com/albums/orderly-chaos/</link>
+				<link>https://gergosuto.com/albums/orderly-chaos/</link>
 				<pubDate>Fri, 13 Nov 2026 00:00:00 +0100</pubDate>
-				<guid>gergosuto.com/albums/orderly-chaos/</guid>
+				<guid>https://gergosuto.com/albums/orderly-chaos/</guid>
 				<description>&lt;p&gt;“What are the Dutch like?” Hungarians often ask me this, and the longer I live in the Netherlands, the harder it gets to answer. Stereotypes fall apart once you know enough people. But I have one observation: order and chaos coexist here in surprising balance. Look around just about anywhere for the order, then try King’s Day, New Year’s Eve, or a morning rush-hour bike ride for the chaos. The series &lt;em&gt;Orderly Chaos&lt;/em&gt; tries to capture this interplay in street snapshots.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>What Do You See</title>
-				<link>gergosuto.com/albums/what-do-you-see/</link>
+				<link>https://gergosuto.com/albums/what-do-you-see/</link>
 				<pubDate>Wed, 07 Jan 2015 00:00:00 +0100</pubDate>
-				<guid>gergosuto.com/albums/what-do-you-see/</guid>
+				<guid>https://gergosuto.com/albums/what-do-you-see/</guid>
 				<description></description>
 			</item>
 	</channel>

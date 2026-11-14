@@ -2,128 +2,128 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>gergosuto.com/hu/albums/</loc>
+    <loc>https://gergosuto.com/hu/albums/</loc>
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
+                hreflang="nl"
+                href="https://gergosuto.com/nl/albums/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="en"
-                href="gergosuto.com/albums/"
+                href="https://gergosuto.com/albums/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="hu"
-                href="gergosuto.com/hu/albums/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="nl"
-                href="gergosuto.com/nl/albums/"
+                href="https://gergosuto.com/hu/albums/"
                 />
   </url><url>
-    <loc>gergosuto.com/hu/albums/hatarok-kozott/</loc>
+    <loc>https://gergosuto.com/hu/albums/hatarok-kozott/</loc>
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="gergosuto.com/albums/between-borders/"
+                href="https://gergosuto.com/albums/between-borders/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="hu"
-                href="gergosuto.com/hu/albums/hatarok-kozott/"
+                href="https://gergosuto.com/hu/albums/hatarok-kozott/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="nl"
-                href="gergosuto.com/nl/albums/tussen-grenzen/"
+                href="https://gergosuto.com/nl/albums/tussen-grenzen/"
                 />
   </url><url>
-    <loc>gergosuto.com/hu/albums/rendes-kaosz/</loc>
+    <loc>https://gergosuto.com/hu/albums/rendes-kaosz/</loc>
     <lastmod>2026-11-13T00:00:00+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="nl"
-                href="gergosuto.com/nl/albums/orderlijk-chaos/"
+                href="https://gergosuto.com/nl/albums/orderlijk-chaos/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="gergosuto.com/albums/orderly-chaos/"
+                href="https://gergosuto.com/albums/orderly-chaos/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="hu"
-                href="gergosuto.com/hu/albums/rendes-kaosz/"
+                href="https://gergosuto.com/hu/albums/rendes-kaosz/"
                 />
   </url><url>
-    <loc>gergosuto.com/hu/</loc>
+    <loc>https://gergosuto.com/hu/</loc>
     <lastmod>2025-01-09T00:00:00+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="gergosuto.com/"
+                href="https://gergosuto.com/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="hu"
-                href="gergosuto.com/hu/"
+                href="https://gergosuto.com/hu/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="nl"
-                href="gergosuto.com/nl/"
+                href="https://gergosuto.com/nl/"
                 />
   </url><url>
-    <loc>gergosuto.com/hu/albums/te-mit-latsz/</loc>
+    <loc>https://gergosuto.com/hu/albums/te-mit-latsz/</loc>
     <lastmod>2015-01-07T00:00:00+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="hu"
-                href="gergosuto.com/hu/albums/te-mit-latsz/"
+                href="https://gergosuto.com/hu/albums/te-mit-latsz/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="nl"
-                href="gergosuto.com/nl/albums/wat-zie-je/"
+                href="https://gergosuto.com/nl/albums/wat-zie-je/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="gergosuto.com/albums/what-do-you-see/"
+                href="https://gergosuto.com/albums/what-do-you-see/"
                 />
   </url><url>
-    <loc>gergosuto.com/hu/categories/</loc>
+    <loc>https://gergosuto.com/hu/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="gergosuto.com/categories/"
+                href="https://gergosuto.com/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="hu"
-                href="gergosuto.com/hu/categories/"
+                href="https://gergosuto.com/hu/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="nl"
-                href="gergosuto.com/nl/categories/"
+                href="https://gergosuto.com/nl/categories/"
                 />
   </url><url>
-    <loc>gergosuto.com/hu/tags/</loc>
+    <loc>https://gergosuto.com/hu/tags/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hu"
+                href="https://gergosuto.com/hu/tags/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="nl"
-                href="gergosuto.com/nl/tags/"
+                href="https://gergosuto.com/nl/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="gergosuto.com/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="hu"
-                href="gergosuto.com/hu/tags/"
+                href="https://gergosuto.com/tags/"
                 />
   </url>
 </urlset>
