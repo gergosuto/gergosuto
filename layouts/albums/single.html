@@ -9,13 +9,15 @@
 <div class="slideshow" id="slideshow">
     {{ $i := 0 }}
     {{ range .Resources.Match "images/*" }}
-        <img src="{{ .RelPermalink }}"></img>
         {{ if eq $i 0 }}
+            <img src="{{ .RelPermalink }}" loading="eager"></img>
             <div class="album-textbox">
                 <h2>{{ page.Title }}</h2>
-                {{ page.Content}}
+                {{ page.Content }}
             </div>
             {{ $i = 1 }}
+        {{ else }}
+            <img src="{{ .RelPermalink }}" loading="lazy"></img>
         {{ end }}
     {{ end }}
 </div>

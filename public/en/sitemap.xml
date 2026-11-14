@@ -95,6 +95,11 @@
     <loc>https://gergosuto.com/categories/</loc>
     <xhtml:link
                 rel="alternate"
+                hreflang="en"
+                href="https://gergosuto.com/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="hu"
                 href="https://gergosuto.com/hu/categories/"
                 />
@@ -103,13 +108,13 @@
                 hreflang="nl"
                 href="https://gergosuto.com/nl/categories/"
                 />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://gergosuto.com/categories/"
-                />
   </url><url>
     <loc>https://gergosuto.com/tags/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="nl"
+                href="https://gergosuto.com/nl/tags/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -119,11 +124,6 @@
                 rel="alternate"
                 hreflang="hu"
                 href="https://gergosuto.com/hu/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="nl"
-                href="https://gergosuto.com/nl/tags/"
                 />
   </url>
 </urlset>

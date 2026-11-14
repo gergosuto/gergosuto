@@ -6,11 +6,6 @@
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="nl"
-                href="https://gergosuto.com/nl/albums/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="https://gergosuto.com/albums/"
                 />
@@ -18,6 +13,11 @@
                 rel="alternate"
                 hreflang="hu"
                 href="https://gergosuto.com/hu/albums/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="nl"
+                href="https://gergosuto.com/nl/albums/"
                 />
   </url><url>
     <loc>https://gergosuto.com/hu/albums/hatarok-kozott/</loc>
