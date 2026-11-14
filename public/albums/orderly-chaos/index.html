@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html
+    style="background-color: #222; background-image: linear-gradient(#222, #444, #222);">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content='#222'>
+        <title>Orderly Chaos &ndash; Gergő Sütő – Personal Website</title>
+        <link rel="stylesheet" href="/style.css">
+        <link rel="icon" type="image/x-icon" href="/favicon.png">
+    </head>
+    <body>
+        
+<nav class="album-navigation">
+    <a href='/'>&#10005;</a>
+    <a href="gergosuto.com/albums/between-borders/">&larr;</a>
+    <a href="gergosuto.com/albums/what-do-you-see/">&rarr;</a>
+</nav>
+<div class="slideshow" id="slideshow">
+    
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/a.jpg"></img>
+        
+            <div class="album-textbox">
+                <h2>Orderly Chaos</h2>
+                <p>“What are the Dutch like?” Hungarians often ask me this, and the longer I live in the Netherlands, the harder it gets to answer. Stereotypes fall apart once you know enough people. But I have one observation: order and chaos coexist here in surprising balance. Look around just about anywhere for the order, then try King’s Day, New Year’s Eve, or a morning rush-hour bike ride for the chaos. The series <em>Orderly Chaos</em> tries to capture this interplay in street snapshots.</p>
+
+            </div>
+            
+        
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/b.jpg"></img>
+        
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/c.jpg"></img>
+        
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/d.jpg"></img>
+        
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/e.jpg"></img>
+        
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/f.jpg"></img>
+        
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/g.jpg"></img>
+        
+    
+        <img src="gergosuto.com/albums/orderly-chaos/images/h.jpg"></img>
+        
+    
+</div>
+<footer class="album-footer">
+    <small>
+        8 photos, the Netherlands
+    </small>
+</footer>
+<script>
+    const scroller = document.getElementById('slideshow');
+
+    scroller.addEventListener('wheel', (e) => {
+        
+        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+        
+        e.preventDefault();
+        scroller.scrollLeft += e.deltaY;
+    }, { passive: false });
+</script>
+
+    </body>
+</html>

@@ -14,8 +14,6 @@ Momenteel ben ik adviseur bij [Alba Concepts](https://albaconcepts.nl), een Nede
 
 Eerder was ik academisch onderzoeker aan de [Universiteit Utrecht](https://www.uu.nl) (2024-2026), waar ik de economische en milieu-effecten van circulariteit maatregelen onderzocht voor materialen als staal, cement en kunststoffen. Daarvoor werkte ik bij de stichting [Circle Economy](https://www.circle-economy.com) (2023), waar wij de stand van de circulaire economie in landen en steden over de hele wereld in kaart brachten.
 
-**Links**
-
 [Alba Concepts](https://albaconcepts.nl/team)\
 [LinkedIn](https://www.linkedin.com/in/gergosuto)
 

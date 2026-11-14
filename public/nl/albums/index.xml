@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Wed, 07 Jan 2015 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Sat, 14 Nov 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="gergosuto.com/nl/albums/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tussen grenzen</title>
+				<link>gergosuto.com/nl/albums/tussen-grenzen/</link>
+				<pubDate>Sat, 14 Nov 2026 00:00:00 +0100</pubDate>
+				<guid>gergosuto.com/nl/albums/tussen-grenzen/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ordelijk chaos</title>
+				<link>gergosuto.com/nl/albums/orderlijk-chaos/</link>
+				<pubDate>Fri, 13 Nov 2026 00:00:00 +0100</pubDate>
+				<guid>gergosuto.com/nl/albums/orderlijk-chaos/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Wat zie je?</title>
 				<link>gergosuto.com/nl/albums/wat-zie-je/</link>
