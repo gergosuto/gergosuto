@@ -6,8 +6,8 @@
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="https://gergosuto.com/albums/"
+                hreflang="nl"
+                href="https://gergosuto.com/nl/albums/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -16,8 +16,8 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="nl"
-                href="https://gergosuto.com/nl/albums/"
+                hreflang="en"
+                href="https://gergosuto.com/albums/"
                 />
   </url><url>
     <loc>https://gergosuto.com/hu/albums/hatarok-kozott/</loc>
@@ -112,6 +112,11 @@
     <loc>https://gergosuto.com/hu/tags/</loc>
     <xhtml:link
                 rel="alternate"
+                hreflang="en"
+                href="https://gergosuto.com/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="hu"
                 href="https://gergosuto.com/hu/tags/"
                 />
@@ -119,11 +124,6 @@
                 rel="alternate"
                 hreflang="nl"
                 href="https://gergosuto.com/nl/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://gergosuto.com/tags/"
                 />
   </url>
 </urlset>

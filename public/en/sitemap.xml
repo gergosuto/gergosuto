@@ -11,13 +11,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="hu"
-                href="https://gergosuto.com/hu/albums/"
+                hreflang="nl"
+                href="https://gergosuto.com/nl/albums/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="nl"
-                href="https://gergosuto.com/nl/albums/"
+                hreflang="hu"
+                href="https://gergosuto.com/hu/albums/"
                 />
   </url><url>
     <loc>https://gergosuto.com/albums/between-borders/</loc>
@@ -112,11 +112,6 @@
     <loc>https://gergosuto.com/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="nl"
-                href="https://gergosuto.com/nl/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="https://gergosuto.com/tags/"
                 />
@@ -124,6 +119,11 @@
                 rel="alternate"
                 hreflang="hu"
                 href="https://gergosuto.com/hu/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="nl"
+                href="https://gergosuto.com/nl/tags/"
                 />
   </url>
 </urlset>
