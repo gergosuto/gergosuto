@@ -24,5 +24,3 @@ Previously I was an academic researcher at [Utrecht University](https://www.uu.n
 I publish my photos on this website. It mainly exists as a shorthand when I want to show someone my favourite photos at a party.
 
 {{< album-list >}}
-
-If you are looking for inspiring, contemporary photographers, I can recommend the unsolvable urban fragments of [Sarah van Rij](https://www.sarahvanrij.com), the metaphorical black-and-whites of [Terry LaRue](https://leica-camera.blog/2023/01/09/frames-between-the-pain), and [Hayahisa Tomiyasu](http://www.tomiyasuhayahisa.com)'s methodical searches for the unexpected in the everyday.

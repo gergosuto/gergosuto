@@ -25,5 +25,3 @@ Ik publiceer mijn foto's op deze website. Deze is in de eerste plaats bedoeld vo
 
 **Albums**
 {{< album-list >}}
-
-Op zoek naar inspirerende, hedendaagse fotografen? Mijn aanbevelingen zijn de onoplosbaar stadsgezichten van [Sarah van Rij](https://www.sarahvanrij.com), de metaforische zwart-witbeelden van [Terry LaRue](https://leica-camera.blog/2023/01/09/frames-between-the-pain), en de zoektochten van [Hayahisa Tomiyasu](http://www.tomiyasuhayahisa.com) naar het onverwachte in het alledagse.

@@ -24,5 +24,3 @@ A munkámon kívül szeretek fotózni. Valami elvarázsol abban, hogy egy pillan
 Ezen a weboldalon teszem közzé a fotóimat. Leginkább arra az esetre szolgál, amikor egy buliban meg akarom mutatni valakinek a kedvenc képeimet.
 
 {{< album-list >}}
-
-Ha inspiráló, kortárs fotósokat keresel, ajánlanom [Sarah van Rij](https://www.sarahvanrij.com) kibogozhatatlan városképeit, [Hayahisa Tomiyasu](http://www.tomiyasuhayahisa.com) váratlanok utáni keresését mindennapi helyeken    , vagy [Terry LaRue](https://leica-camera.blog/2023/01/09/frames-between-the-pain) metaforákkal teli fekete-fehér képeit.
