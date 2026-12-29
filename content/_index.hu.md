@@ -24,3 +24,5 @@ A munkámon kívül szeretek fotózni. Valami elvarázsol abban, hogy egy pillan
 Ezen a weboldalon teszem közzé a fotóimat. Leginkább arra az esetre szolgál, amikor egy buliban meg akarom mutatni valakinek a kedvenc képeimet.
 
 {{< album-list >}}
+
+Fotózással kapcsolatban itt érhetsz el: *{{< contact >}}*.

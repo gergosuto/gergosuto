@@ -25,3 +25,5 @@ Ik publiceer mijn foto's op deze website. Deze is in de eerste plaats bedoeld vo
 
 **Albums**
 {{< album-list >}}
+
+Je kunt contact met me opnemen over fotografie via *{{< contact >}}*.

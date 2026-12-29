@@ -24,3 +24,5 @@ Previously I was an academic researcher at [Utrecht University](https://www.uu.n
 I publish my photos on this website. It mainly exists as a shorthand when I want to show someone my favourite photos at a party.
 
 {{< album-list >}}
+
+You can reach out to me about photography via *{{< contact >}}*.

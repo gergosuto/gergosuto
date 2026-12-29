@@ -12,6 +12,8 @@ languages:
     label: Nederlands
     locale: nl
     title: Gergő Sütő – Persoonlijke website
+params:
+  email: hello@gergosuto.com
 # markup:
 #   goldmark:
 #     renderer:
