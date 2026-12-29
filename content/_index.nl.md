@@ -23,7 +23,7 @@ Eerder was ik academisch onderzoeker aan de [Universiteit Utrecht](https://www.u
 
 Ik publiceer mijn foto's op deze website. Deze is in de eerste plaats bedoeld voor situaties waarin ik op een feestje mijn favoriete foto's aan iemand wil laten zien.
 
-**Albums**
+**Projecten**
 {{< album-list >}}
 
 Je kunt contact met me opnemen over fotografie via *{{< contact >}}*.
