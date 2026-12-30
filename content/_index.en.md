@@ -19,7 +19,7 @@ Previously I was an academic researcher at [Utrecht University](https://www.uu.n
 
 ### Photography
 
-*Unprofessionally*, I am interested in photography. I find something incredible about freezing momentary views of my surroundings, and later looking back at these frozen views of mine and others.
+*Unprofessionally*, I am a photographer. I mainly do documentary photography, using the camera to explore my immediate surroundings from new angles. As an expat, observing cultural differences is a frequent theme in my work.
 
 I publish my photos on this website. It mainly exists as a shorthand when I want to show someone my favourite photos at a party.
 
