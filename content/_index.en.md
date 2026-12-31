@@ -12,7 +12,7 @@ I am trained mainly in methods of [industrial ecology](https://en.wikipedia.org/
 
 Currently I am a consultant at [Alba Concepts](https://albaconcepts.nl), a Dutch consultancy advancing circularity in the construction sector. Here I contribute to sustainability and circularity assessments of buildings and buildings components.
 
-Previously I was an academic researcher at [Utrecht University](https://www.uu.nl) (2024-2026) where I studied the environmental and economic trade-offs of circularity measures for materials like steel, cement, and plastics. Prior to that, I worked at the [Circle Economy](https://www.circle-economy.com) foundation (2023) on assessing the state of the circular economy in countries and cities around the world.
+Previously I was an academic researcher at [Utrecht University](https://www.uu.nl) (2024-2026) where I studied the environmental and economic trade-offs of circularity measures for materials like steel, cement, and plastics. Prior to that, I worked at [Circle Economy](https://www.circle-economy.com) (2023) on assessing the state of the circular economy in countries and cities around the world.
 
 [Alba Concepts](https://albaconcepts.nl/team)\
 [LinkedIn](https://www.linkedin.com/in/gergosuto)
